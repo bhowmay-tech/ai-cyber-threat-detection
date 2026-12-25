@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="55%" stop-color="#0b1018"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#d97e73" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#d97e73" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="364" rx="16" fill="none" stroke="rgba(242,240,235,0.14)" stroke-width="1.5"/>
+  
+      <path d="M720 270 Q790 120 860 210 T1000 180 T1110 240" fill="none" stroke="#d97e73" stroke-width="3.5" opacity="0.85"/>
+      <path d="M720 295 Q800 185 880 250 T1020 210 T1110 270" fill="none" stroke="#e0b882" stroke-width="2" opacity="0.55"/>
+      <circle cx="860" cy="210" r="6" fill="#fff"/>
+      <circle cx="1000" cy="180" r="6" fill="#d97e73"/>
+    
+  <text x="72" y="112" fill="#d97e73" font-family="monospace" font-size="18" letter-spacing="4">MAJOR 08 · CYBERSECURITY AI</text>
+  <text x="72" y="200" fill="#f2f0eb" font-family="sans-serif" font-weight="800" font-size="44">AI-Powered Cyber Threat Det…</text>
+  <text x="72" y="252" fill="#b8c2cc" font-family="sans-serif" font-size="21">Log anomaly SIEM detecting SQLi, XSS, path traversal, b…</text>
+  <rect x="72" y="294" width="142" height="3" fill="#d97e73"/>
+  <text x="72" y="346" fill="rgba(242,240,235,0.58)" font-family="monospace" font-size="15" letter-spacing="3">BHOWMAVERSE · GAGAN SAI SARVA BHOWMA</text>
+</svg>

@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { analyzeLogs, SAMPLE_LOGS } from '../src/engine.mjs';
+test('detects SQLi, XSS, traversal, and brute-force burst', () => { const r = analyzeLogs(SAMPLE_LOGS); assert.equal(r.riskPosture, 'CRITICAL'); assert.ok(r.alertCount >= 4); });
